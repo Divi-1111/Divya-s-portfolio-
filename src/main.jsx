@@ -11,7 +11,7 @@ const tiles=[
  {id:'experience',title:'Experience',tag:'INTERNSHIPS',body:'Data Masking Intern — MAGE DATA, June–July 2025. Exposure to data privacy, masking and security practices.\n\nArtificial Intelligence Intern — Barola Technologies, June 2024. Exposure to Python, face recognition and image processing.'},
  {id:'certification',title:'Certification',tag:'LEARNING',body:'Data Science & Deep Learning — Infosys Springboard'},
  {id:'skills',title:'Skills & interests',tag:'WHAT I DO',body:'Technical experience: Python, C, SQL, HTML, CSS, JavaScript; data masking, debugging and testing.\n\nInterests: Artificial Intelligence, Cybersecurity and Data Science.\n\nSoft skills: teamwork, adaptability, coordination and leadership.\n\nLanguages known: English, Tamil, Telugu and Hindi.'},
- {id:'contact',title:'Let’s connect',tag:'SAY HELLO',body:'GitHub: github.com/Divi-1111\n\nLinkedIn: linkedin.com/in/divya-srinivasan-5133732ba\n\nEmail: divyasrinivasan.1105@gmail.com\n\nPhone: +91 8778919293'}
+ {id:'contact',title:'Let’s connect',tag:'SAY HELLO',body:'GitHub: github.com/Divi-1111\n\nLinkedIn: linkedin.com/in/divya-srinivasan-5133732ba\n\nEmail: divyasrinivasan.1105@gmail.com\n\n'}
 ];
 function App(){const [active,setActive]=useState(null),[pos,setPos]=useState({x:0,y:0}),[mobileMenu,setMobileMenu]=useState(false);const drag=useRef(null);const moved=useRef(false);
  const start=e=>{if(e.button!==0)return;drag.current={x:e.clientX,y:e.clientY,px:pos.x,py:pos.y};moved.current=false};
